@@ -25,7 +25,7 @@
 
 > docker pull phpmyadmin/phpmyadmin:latest
 
-> docker run --name **my-own-phpmyadmin** -d --link **my-own-mysql:db** -p 8081:80 phpmyadmin/phpmyadmin
+> docker run --name **my-own-phpmyadmin** -d --link **my-own-mysql:db** -p 8081:80 phpmyadmin
 
 - The parameters --name and -d have been explained in the previous section.
 - The option --link provides access to another container running in the host. In our case the container is the one created in the previous section, called my-own-mysql and the resource accessed is the MySQL db.
