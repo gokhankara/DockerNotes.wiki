@@ -42,6 +42,7 @@ Detaylı bilgi için [tıklayınız](https://thenewstack.io/docker-makes-deployi
 ## NginX Kurulumu
 
 ## Portainer Kurulumu
+> docker pull portainer/portainer
 
 # Hata Durumları
 
