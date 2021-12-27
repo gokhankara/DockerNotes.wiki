@@ -13,6 +13,10 @@
 
 # Hata Durumları
 
+## Docker Komutları
+### docker images => image listesini verir.
+### docker ps => Çalışmasını sürdüren container listesini verir.
+### docker ps -a => Container'ların çalışma geçmişi verir.
 ## Docker Erişim Hatası
 Sunucu'ya Putty üzerinden ssh ile eriştikten sonra docker ile erişim yapmak istenildiğinde aşağıdaki gibi hata verebiliyor. 
 
