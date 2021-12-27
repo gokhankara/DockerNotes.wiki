@@ -1,23 +1,22 @@
-# Centos Kurulumu
+# Kurulumlar
+## Centos Kurulumu
 
+## Docker Kurulumu
 
+## MySQL Kurulumu
 
-# Docker Kurulumu
+## Wordpress Kurulumu
 
-# MySQL Kurulumu
+## NginX Kurulumu
 
-# Wordpress Kurulumu
-
-# NginX Kurulumu
-
-# Portainer Kurulumu
+## Portainer Kurulumu
 
 # Hata Durumları
 
 ## Docker Erişim Hatası
 Sunucu'ya Putty üzerinden ssh ile eriştikten sonra docker ile erişim yapmak istenildiğinde aşağıdaki gibi hata verebiliyor. 
-Hata: 
 
+Hata: 
 **Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.40/containers/json: dial unix /var/run/docker.sock: connect: permission denied**
 
 Çözüm:
