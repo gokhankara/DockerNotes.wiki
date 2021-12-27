@@ -12,7 +12,10 @@
 
 > docker info
 ## MySQL Kurulumu
+> docker pull mysql:latest
 
+> docker run --name **my-own-mysql** -e MYSQL_ROOT_PASSWORD=**mypass123** -d mysql:latest
+** Docker pull etmeden de yukarıdaki run komutu ile pull sağlanmaktadır.
 ## Wordpress Kurulumu
 
 ## NginX Kurulumu
@@ -59,3 +62,7 @@ Hata:
 
 Çözüm:
 **sudo chmod 666 /var/run/docker.sock**
+
+# Yol Haritası
+* [Asp.Net Core Uygulaması Docker’da Deploy Etme İşlemi(Dockerize an ASP.NET Core Application)](https://medium.com/devopsturkiye/asp-net-core-uygulamas%C4%B1-dockerda-deploy-etme-i%CC%87%C5%9Flemi-ba54fe2a8758)
+* [Docker Compose](https://www.mobilhanem.com/docker-compose-ile-birden-fazla-container-yonetimi/)
