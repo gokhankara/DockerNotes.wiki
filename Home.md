@@ -16,8 +16,29 @@
 
 > docker run --name **my-own-mysql** -e MYSQL_ROOT_PASSWORD=**mypass123** -d mysql:latest
 ** Docker pull etmeden de yukarıdaki run komutu ile pull sağlanmaktadır.
+
+> docker exec -it **my-own-mysql** bash
+
+> mysql --user=**root** --password=**mypass123**
+
+## PhpMyAdmin
+
+> docker pull phpmyadmin/phpmyadmin:latest
+
+> docker run --name **my-own-phpmyadmin** -d --link **my-own-mysql:db** -p 8081:80 phpmyadmin/phpmyadmin
+
+- The parameters --name and -d have been explained in the previous section.
+- The option --link provides access to another container running in the host. In our case the container is the one created in the previous section, called my-own-mysql and the resource accessed is the MySQL db.
+- The mapping between the host ports and the container ports is done using the option -p followed by the port number of the host (8081) that will be redirected to the port number of the container (80, where the ngix server with the phpMyAdmin web app is installed).
+- Finally, the docker run command needs the image used to create the container, so we will use the phpmyadmin image just pulled from docker hub.
+
 ## Wordpress Kurulumu
 
+> docker pull wordpress:latest
+
+> docker run **-e WORDPRESS_DB_USER=_wpuser_** **-e WORDPRESS_DB_PASSWORD=_PASSWORD2_** **-e WORDPRESS_DB_NAME=_wordpress_db_** -p 8081:80 -v /opt/wordpress/html:/var/www/html --link wordpressdb:mysql --name wpcontainer -d wordpress
+
+Detaylı bilgi için [tıklayınız](https://thenewstack.io/docker-makes-deploying-wordpress-is-easier-than-ever/)
 ## NginX Kurulumu
 
 ## Portainer Kurulumu
