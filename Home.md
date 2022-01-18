@@ -51,6 +51,15 @@ Detaylı bilgi için [tıklayınız](https://thenewstack.io/docker-makes-deployi
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v portainer_data:/data \
     cr.portainer.io/portainer/portainer-ce:2.9.3
+
+### Portainer Password Reset
+> docker stop "id-portainer-container"
+
+> docker run --rm -v portainer_data:/data portainer/helper-reset-password
+
+> docker start "id-portainer-container"
+
+
 ## minIO Kurulumu
 > docker pull minio/minio
 
