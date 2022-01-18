@@ -44,6 +44,9 @@ Detaylı bilgi için [tıklayınız](https://thenewstack.io/docker-makes-deployi
 ## Portainer Kurulumu
 > docker pull portainer/portainer
 
+## minIO Kurulumu
+> docker pull minio/minio
+
 # Hata Durumları
 
 ## Docker Komutları
